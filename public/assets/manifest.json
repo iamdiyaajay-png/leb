@@ -1,0 +1,832 @@
+[
+  {
+    "id": "street_lamp_02",
+    "kind": "model",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "authors": "Josh Dean",
+    "entry": "/assets/models/street_lamp_02/street_lamp_02_1k.gltf",
+    "totalKB": 1826
+  },
+  {
+    "id": "painted_wooden_bench",
+    "kind": "model",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "authors": "Kirill Sannikov",
+    "entry": "/assets/models/painted_wooden_bench/painted_wooden_bench_1k.gltf",
+    "totalKB": 1943
+  },
+  {
+    "id": "shrub_03",
+    "kind": "model",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "authors": "Rico Cilliers",
+    "entry": "/assets/models/shrub_03/shrub_03_1k.gltf",
+    "totalKB": 1591
+  },
+  {
+    "id": "periwinkle_plant",
+    "kind": "model",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "authors": "Amal Kumar",
+    "entry": "/assets/models/periwinkle_plant/periwinkle_plant_1k.gltf",
+    "totalKB": 2856
+  },
+  {
+    "id": "planter_box_01",
+    "kind": "model",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "authors": "James Ray Cock",
+    "entry": "/assets/models/planter_box_01/planter_box_01_1k.gltf",
+    "totalKB": 2285
+  },
+  {
+    "id": "CoffeeCart_01",
+    "kind": "model",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "authors": "Joe Seabuhr",
+    "entry": "/assets/models/CoffeeCart_01/CoffeeCart_01_1k.gltf",
+    "totalKB": 1792
+  },
+  {
+    "id": "clean_asphalt",
+    "kind": "texture",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "authors": "Dimitrios Savva",
+    "maps": {
+      "diff": "/assets/textures/clean_asphalt/clean_asphalt_diff_1k.jpg",
+      "nor": "/assets/textures/clean_asphalt/clean_asphalt_nor_1k.jpg",
+      "rough": "/assets/textures/clean_asphalt/clean_asphalt_rough_1k.jpg"
+    },
+    "totalKB": 2066
+  },
+  {
+    "id": "brushed_concrete",
+    "kind": "texture",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "authors": "Dario Barresi, Dimitrios Savva",
+    "maps": {
+      "diff": "/assets/textures/brushed_concrete/brushed_concrete_diff_1k.jpg",
+      "nor": "/assets/textures/brushed_concrete/brushed_concrete_nor_1k.jpg",
+      "rough": "/assets/textures/brushed_concrete/brushed_concrete_rough_1k.jpg"
+    },
+    "totalKB": 2342
+  },
+  {
+    "id": "brick_pavement_02",
+    "kind": "texture",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "authors": "Charlotte Baglioni",
+    "maps": {
+      "diff": "/assets/textures/brick_pavement_02/brick_pavement_02_diff_1k.jpg",
+      "nor": "/assets/textures/brick_pavement_02/brick_pavement_02_nor_1k.jpg",
+      "rough": "/assets/textures/brick_pavement_02/brick_pavement_02_rough_1k.jpg"
+    },
+    "totalKB": 2420
+  },
+  {
+    "id": "sandstone_blocks_05",
+    "kind": "texture",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "authors": "Rob Tuytel",
+    "maps": {
+      "diff": "/assets/textures/sandstone_blocks_05/sandstone_blocks_05_diff_1k.jpg",
+      "nor": "/assets/textures/sandstone_blocks_05/sandstone_blocks_05_nor_1k.jpg",
+      "rough": "/assets/textures/sandstone_blocks_05/sandstone_blocks_05_rough_1k.jpg"
+    },
+    "totalKB": 2022
+  },
+  {
+    "id": "plaster_grey_04",
+    "kind": "texture",
+    "license": "CC0 1.0 Universal (Poly Haven)",
+    "authors": "Rob Tuytel",
+    "maps": {
+      "diff": "/assets/textures/plaster_grey_04/plaster_grey_04_diff_1k.jpg",
+      "nor": "/assets/textures/plaster_grey_04/plaster_grey_04_nor_1k.jpg",
+      "rough": "/assets/textures/plaster_grey_04/plaster_grey_04_rough_1k.jpg"
+    },
+    "totalKB": 1768
+  },
+  {
+    "id": "CesiumMan",
+    "kind": "model",
+    "source": "Khronos glTF-Sample-Assets",
+    "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CesiumMan",
+    "downloadUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CesiumMan/glTF-Binary/CesiumMan.glb",
+    "creators": "Cesium (Analytical Graphics, Inc.)",
+    "license": "CC-BY 4.0 International",
+    "attribution": "© 2017 Cesium (CC-BY 4.0); Cesium logo mark non-copyrightable",
+    "entry": "/assets/models/CesiumMan/CesiumMan.glb",
+    "totalKB": 428
+  },
+  {
+    "id": "CesiumMilkTruck",
+    "kind": "model",
+    "source": "Khronos glTF-Sample-Assets",
+    "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CesiumMilkTruck",
+    "downloadUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CesiumMilkTruck/glTF-Binary/CesiumMilkTruck.glb",
+    "creators": "Cesium (Analytical Graphics, Inc.)",
+    "license": "CC-BY 4.0 International",
+    "attribution": "© 2017 Cesium (CC-BY 4.0); Cesium logo mark non-copyrightable",
+    "entry": "/assets/models/CesiumMilkTruck/CesiumMilkTruck.glb",
+    "totalKB": 361
+  },
+  {
+    "id": "covered_car",
+    "kind": "model",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/covered_car",
+    "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/covered_car/covered_car_1k.gltf",
+    "creators": "MP",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/covered_car/covered_car_1k.gltf",
+    "totalKB": 2294
+  },
+  {
+    "id": "Tree_01_Art",
+    "kind": "model",
+    "source": "Polygonal Mind Open Source (via ToxSam GLB Collection)",
+    "sourceUrl": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/blob/main/projects/MomusPark/Tree_01_Art.glb",
+    "downloadUrl": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/MomusPark/Tree_01_Art.glb",
+    "creators": "Polygonal Mind",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/Tree_01_Art/Tree_01_Art.glb",
+    "totalKB": 992
+  },
+  {
+    "id": "Tree_03_Art",
+    "kind": "model",
+    "source": "Polygonal Mind Open Source (via ToxSam GLB Collection)",
+    "sourceUrl": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/blob/main/projects/MomusPark/Tree_03_Art.glb",
+    "downloadUrl": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/MomusPark/Tree_03_Art.glb",
+    "creators": "Polygonal Mind",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/Tree_03_Art/Tree_03_Art.glb",
+    "totalKB": 1374
+  },
+  {
+    "id": "PalmTree_Art",
+    "kind": "model",
+    "source": "Polygonal Mind Open Source (via ToxSam GLB Collection)",
+    "sourceUrl": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/blob/main/projects/tomb-chaser-1/PalmTree_Art.glb",
+    "downloadUrl": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/tomb-chaser-1/PalmTree_Art.glb",
+    "creators": "Polygonal Mind",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/PalmTree_Art/PalmTree_Art.glb",
+    "totalKB": 735
+  },
+  {
+    "id": "Light_Streetlight_01",
+    "kind": "model",
+    "source": "Polygonal Mind Open Source (via ToxSam GLB Collection)",
+    "sourceUrl": "https://github.com/ToxSam/cc0-models-Polygonal-Mind/blob/main/projects/ca-world/Light_Streetlight_01.glb",
+    "downloadUrl": "https://raw.githubusercontent.com/ToxSam/cc0-models-Polygonal-Mind/main/projects/ca-world/Light_Streetlight_01.glb",
+    "creators": "Polygonal Mind",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/Light_Streetlight_01/Light_Streetlight_01.glb",
+    "totalKB": 2603
+  },
+  {
+    "id": "Travertine005",
+    "kind": "texture",
+    "source": "ambientCG",
+    "sourceUrl": "https://ambientcg.com/view?id=Travertine005",
+    "downloadUrl": "https://ambientcg.com/get?file=Travertine005_1K-JPG.zip",
+    "creators": "ambientCG (Lennart Demes)",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "maps": {
+      "map": "/assets/textures/Travertine005/Travertine005_1K-JPG_Color.jpg",
+      "normalMap": "/assets/textures/Travertine005/Travertine005_1K-JPG_NormalGL.jpg",
+      "roughnessMap": "/assets/textures/Travertine005/Travertine005_1K-JPG_Roughness.jpg"
+    },
+    "totalKB": 2307
+  },
+  {
+    "id": "SolarPanel003",
+    "kind": "texture",
+    "source": "ambientCG",
+    "sourceUrl": "https://ambientcg.com/view?id=SolarPanel003",
+    "downloadUrl": "https://ambientcg.com/get?file=SolarPanel003_1K-JPG.zip",
+    "creators": "ambientCG (Lennart Demes)",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "maps": {
+      "map": "/assets/textures/SolarPanel003/SolarPanel003_1K-JPG_Color.jpg",
+      "metalnessMap": "/assets/textures/SolarPanel003/SolarPanel003_1K-JPG_Metalness.jpg",
+      "normalMap": "/assets/textures/SolarPanel003/SolarPanel003_1K-JPG_NormalGL.jpg",
+      "roughnessMap": "/assets/textures/SolarPanel003/SolarPanel003_1K-JPG_Roughness.jpg"
+    },
+    "totalKB": 2379
+  },
+  {
+    "id": "Facade021A",
+    "kind": "texture",
+    "source": "ambientCG",
+    "sourceUrl": "https://ambientcg.com/view?id=Facade021A",
+    "downloadUrl": "https://ambientcg.com/get?file=Facade021A_1K-JPG.zip",
+    "creators": "ambientCG (Lennart Demes)",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "maps": {
+      "map": "/assets/textures/Facade021A/Facade021A_1K-JPG_Color.jpg",
+      "metalnessMap": "/assets/textures/Facade021A/Facade021A_1K-JPG_Metalness.jpg",
+      "normalMap": "/assets/textures/Facade021A/Facade021A_1K-JPG_NormalGL.jpg",
+      "roughnessMap": "/assets/textures/Facade021A/Facade021A_1K-JPG_Roughness.jpg"
+    },
+    "totalKB": 2550
+  },
+  {
+    "id": "female-adult-01",
+    "kind": "model",
+    "source": "CodeLove 3D Library (Rigged Adults)",
+    "sourceUrl": "https://models.codelove.in/models/female-adult-01/",
+    "downloadUrl": "https://models.codelove.in/models/female-adult-01.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/female-adult-01.glb",
+    "totalKB": 1004
+  },
+  {
+    "id": "female-adult-02",
+    "kind": "model",
+    "source": "CodeLove 3D Library (Rigged Adults)",
+    "sourceUrl": "https://models.codelove.in/models/female-adult-02/",
+    "downloadUrl": "https://models.codelove.in/models/female-adult-02.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/female-adult-02.glb",
+    "totalKB": 1011
+  },
+  {
+    "id": "male-adult-01",
+    "kind": "model",
+    "source": "CodeLove 3D Library (Rigged Adults)",
+    "sourceUrl": "https://models.codelove.in/models/male-adult-01/",
+    "downloadUrl": "https://models.codelove.in/models/male-adult-01.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/male-adult-01.glb",
+    "totalKB": 909
+  },
+  {
+    "id": "male-adult-02",
+    "kind": "model",
+    "source": "CodeLove 3D Library (Rigged Adults)",
+    "sourceUrl": "https://models.codelove.in/models/male-adult-02/",
+    "downloadUrl": "https://models.codelove.in/models/male-adult-02.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/male-adult-02.glb",
+    "totalKB": 846
+  },
+  {
+    "id": "m_walk_neutral_01",
+    "kind": "animation",
+    "source": "CodeLove 3D Library (Animations)",
+    "sourceUrl": "https://models.codelove.in/",
+    "downloadUrl": "https://models.codelove.in/animations/m_walk_neutral_01.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/m_walk_neutral_01.glb",
+    "totalKB": 43
+  },
+  {
+    "id": "m_idle_neutral_01",
+    "kind": "animation",
+    "source": "CodeLove 3D Library (Animations)",
+    "sourceUrl": "https://models.codelove.in/",
+    "downloadUrl": "https://models.codelove.in/animations/m_idle_neutral_01.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/m_idle_neutral_01.glb",
+    "totalKB": 111
+  },
+  {
+    "id": "tuk-tuk",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/vehicles/tuk-tuk/",
+    "downloadUrl": "https://grab3d.com/dl/tuk-tuk/tuk-tuk.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/vehicles/tuk-tuk.glb",
+    "totalKB": 911
+  },
+  {
+    "id": "electric-car",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/vehicles/electric-car/",
+    "downloadUrl": "https://grab3d.com/dl/electric-car/electric-car.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/vehicles/electric-car.glb",
+    "totalKB": 1133
+  },
+  {
+    "id": "compact-car",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/vehicles/compact-car/",
+    "downloadUrl": "https://grab3d.com/dl/compact-car/compact-car.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/vehicles/compact-car.glb",
+    "totalKB": 1130
+  },
+  {
+    "id": "e-scooter",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/vehicles/e-scooter/",
+    "downloadUrl": "https://grab3d.com/dl/e-scooter/e-scooter.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/vehicles/e-scooter.glb",
+    "totalKB": 756
+  },
+  {
+    "id": "jungle-tree-light",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/nature/jungle-tree/",
+    "downloadUrl": "https://grab3d.com/dl/jungle-tree/jungle-tree-light.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/nature/jungle-tree-light.glb",
+    "totalKB": 589
+  },
+  {
+    "id": "birch-grove-light",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/nature/birch-grove/",
+    "downloadUrl": "https://grab3d.com/dl/birch-grove/birch-grove-light.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/nature/birch-grove-light.glb",
+    "totalKB": 736
+  },
+  {
+    "id": "street_lamp_01",
+    "kind": "model",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/street_lamp_01",
+    "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/street_lamp_01/street_lamp_01_1k.gltf",
+    "creators": "Josh Dean",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/street_lamp_01/street_lamp_01_1k.gltf",
+    "totalKB": 2115
+  },
+  {
+    "id": "shrub_04",
+    "kind": "model",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/shrub_04",
+    "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_04/shrub_04_1k.gltf",
+    "creators": "Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/shrub_04/shrub_04_1k.gltf",
+    "totalKB": 1863
+  },
+  {
+    "id": "grass_medium_01",
+    "kind": "model",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/grass_medium_01",
+    "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_medium_01/grass_medium_01_1k.gltf",
+    "creators": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/grass_medium_01/grass_medium_01_1k.gltf",
+    "totalKB": 2993
+  },
+  {
+    "id": "female-adult-03",
+    "kind": "model",
+    "source": "CodeLove 3D Library (Rigged Adults)",
+    "sourceUrl": "https://models.codelove.in/models/female-adult-03/",
+    "downloadUrl": "https://models.codelove.in/models/female-adult-03.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/female-adult-03.glb",
+    "totalKB": 1069
+  },
+  {
+    "id": "female-adult-04",
+    "kind": "model",
+    "source": "CodeLove 3D Library (Rigged Adults)",
+    "sourceUrl": "https://models.codelove.in/models/female-adult-04/",
+    "downloadUrl": "https://models.codelove.in/models/female-adult-04.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/female-adult-04.glb",
+    "totalKB": 1004
+  },
+  {
+    "id": "male-adult-03",
+    "kind": "model",
+    "source": "CodeLove 3D Library (Rigged Adults)",
+    "sourceUrl": "https://models.codelove.in/models/male-adult-03/",
+    "downloadUrl": "https://models.codelove.in/models/male-adult-03.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/male-adult-03.glb",
+    "totalKB": 1160
+  },
+  {
+    "id": "male-adult-04",
+    "kind": "model",
+    "source": "CodeLove 3D Library (Rigged Adults)",
+    "sourceUrl": "https://models.codelove.in/models/male-adult-04/",
+    "downloadUrl": "https://models.codelove.in/models/male-adult-04.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/male-adult-04.glb",
+    "totalKB": 1047
+  },
+  {
+    "id": "m_gestic_talk_neutral_01",
+    "kind": "animation",
+    "source": "CodeLove 3D Library (Animations)",
+    "sourceUrl": "https://models.codelove.in/",
+    "downloadUrl": "https://models.codelove.in/animations/m_gestic_talk_neutral_01.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/m_gestic_talk_neutral_01.glb",
+    "totalKB": 536
+  },
+  {
+    "id": "city-bus",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/vehicles/city-bus/",
+    "downloadUrl": "https://grab3d.com/dl/city-bus/city-bus.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/vehicles/city-bus.glb",
+    "totalKB": 1271
+  },
+  {
+    "id": "motorcycle-light",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/vehicles/motorcycle/",
+    "downloadUrl": "https://grab3d.com/dl/motorcycle/motorcycle-light.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/vehicles/motorcycle-light.glb",
+    "totalKB": 996
+  },
+  {
+    "id": "fern_02",
+    "kind": "model",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/fern_02",
+    "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fern_02/fern_02_1k.gltf",
+    "creators": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/fern_02/fern_02_1k.gltf",
+    "totalKB": 1119
+  },
+  {
+    "id": "Concrete049",
+    "kind": "texture",
+    "source": "ambientCG",
+    "sourceUrl": "https://ambientcg.com/view?id=Concrete049",
+    "downloadUrl": "https://ambientcg.com/get?file=Concrete049_1K-JPG.zip",
+    "creators": "ambientCG (Lennart Demes)",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "maps": {
+      "map": "/assets/textures/Concrete049/Concrete049_1K-JPG_Color.jpg",
+      "normalMap": "/assets/textures/Concrete049/Concrete049_1K-JPG_NormalGL.jpg",
+      "roughnessMap": "/assets/textures/Concrete049/Concrete049_1K-JPG_Roughness.jpg"
+    },
+    "totalKB": 4770
+  },
+  {
+    "id": "Wood099",
+    "kind": "texture",
+    "source": "ambientCG",
+    "sourceUrl": "https://ambientcg.com/view?id=Wood099",
+    "downloadUrl": "https://ambientcg.com/get?file=Wood099_1K-JPG.zip",
+    "creators": "ambientCG (Lennart Demes)",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "maps": {
+      "map": "/assets/textures/Wood099/Wood099_1K-JPG_Color.jpg",
+      "normalMap": "/assets/textures/Wood099/Wood099_1K-JPG_NormalGL.jpg",
+      "roughnessMap": "/assets/textures/Wood099/Wood099_1K-JPG_Roughness.jpg"
+    },
+    "totalKB": 851
+  },
+  {
+    "id": "PavingStones153",
+    "kind": "texture",
+    "source": "ambientCG",
+    "sourceUrl": "https://ambientcg.com/view?id=PavingStones153",
+    "downloadUrl": "https://ambientcg.com/get?file=PavingStones153_1K-JPG.zip",
+    "creators": "ambientCG (Lennart Demes)",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "maps": {
+      "map": "/assets/textures/PavingStones153/PavingStones153_1K-JPG_Color.jpg",
+      "normalMap": "/assets/textures/PavingStones153/PavingStones153_1K-JPG_NormalGL.jpg",
+      "roughnessMap": "/assets/textures/PavingStones153/PavingStones153_1K-JPG_Roughness.jpg"
+    },
+    "totalKB": 1835
+  },
+  {
+    "id": "oak-tree-light",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/nature/oak-tree/",
+    "downloadUrl": "https://grab3d.com/dl/oak-tree/oak-tree-light.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/nature/oak-tree-light.glb",
+    "totalKB": 780
+  },
+  {
+    "id": "maple-tree",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/nature/maple-tree/",
+    "downloadUrl": "https://grab3d.com/dl/maple-tree/maple-tree.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/nature/maple-tree.glb",
+    "totalKB": 1641
+  },
+  {
+    "id": "backpack",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/props/backpack/",
+    "downloadUrl": "https://grab3d.com/dl/backpack/backpack.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/props/backpack.glb",
+    "totalKB": 958
+  },
+  {
+    "id": "female-adult-05",
+    "kind": "model",
+    "source": "CodeLove 3D Library (Rigged Adults)",
+    "sourceUrl": "https://models.codelove.in/models/female-adult-05/",
+    "downloadUrl": "https://models.codelove.in/models/female-adult-05.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/female-adult-05.glb",
+    "totalKB": 962
+  },
+  {
+    "id": "female-adult-06",
+    "kind": "model",
+    "source": "CodeLove 3D Library (Rigged Adults)",
+    "sourceUrl": "https://models.codelove.in/models/female-adult-06/",
+    "downloadUrl": "https://models.codelove.in/models/female-adult-06.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/female-adult-06.glb",
+    "totalKB": 617
+  },
+  {
+    "id": "male-adult-05",
+    "kind": "model",
+    "source": "CodeLove 3D Library (Rigged Adults)",
+    "sourceUrl": "https://models.codelove.in/models/male-adult-05/",
+    "downloadUrl": "https://models.codelove.in/models/male-adult-05.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/male-adult-05.glb",
+    "totalKB": 1086
+  },
+  {
+    "id": "male-adult-06",
+    "kind": "model",
+    "source": "CodeLove 3D Library (Rigged Adults)",
+    "sourceUrl": "https://models.codelove.in/models/male-adult-06/",
+    "downloadUrl": "https://models.codelove.in/models/male-adult-06.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/male-adult-06.glb",
+    "totalKB": 1193
+  },
+  {
+    "id": "Grass004",
+    "kind": "texture",
+    "source": "ambientCG",
+    "sourceUrl": "https://ambientcg.com/view?id=Grass004",
+    "downloadUrl": "https://ambientcg.com/get?file=Grass004_1K-JPG.zip",
+    "creators": "ambientCG (Lennart Demes)",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "maps": {
+      "map": "/assets/textures/Grass004/Grass004_1K-JPG_Color.jpg",
+      "normalMap": "/assets/textures/Grass004/Grass004_1K-JPG_NormalGL.jpg",
+      "roughnessMap": "/assets/textures/Grass004/Grass004_1K-JPG_Roughness.jpg"
+    },
+    "totalKB": 5056
+  },
+  {
+    "id": "picnic-table",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/furniture/picnic-table/",
+    "downloadUrl": "https://grab3d.com/dl/picnic-table/picnic-table.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/furniture/picnic-table.glb",
+    "totalKB": 592
+  },
+  {
+    "id": "bicycle-light",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/vehicles/bicycle/",
+    "downloadUrl": "https://grab3d.com/dl/bicycle/bicycle-light.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/vehicles/bicycle-light.glb",
+    "totalKB": 990
+  },
+  {
+    "id": "willow-tree",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/nature/willow-tree/",
+    "downloadUrl": "https://grab3d.com/dl/willow-tree/willow-tree.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/nature/willow-tree.glb",
+    "totalKB": 1906
+  },
+  {
+    "id": "cypress-tree",
+    "kind": "model",
+    "source": "Grab3D",
+    "sourceUrl": "https://www.grab3d.com/models/nature/cypress-tree/",
+    "downloadUrl": "https://grab3d.com/dl/cypress-tree/cypress-tree.glb",
+    "creators": "Grab3D",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/nature/cypress-tree.glb",
+    "totalKB": 1585
+  },
+  {
+    "id": "metal_trash_can",
+    "kind": "model",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/metal_trash_can",
+    "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_trash_can/metal_trash_can_1k.gltf",
+    "creators": "GurJas Studios",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/metal_trash_can/metal_trash_can_1k.gltf",
+    "totalKB": 4878
+  },
+  {
+    "id": "f_walk_neutral_01",
+    "kind": "animation",
+    "source": "CodeLove 3D Library (Animations)",
+    "sourceUrl": "https://models.codelove.in/",
+    "downloadUrl": "https://models.codelove.in/animations/f_walk_neutral_01.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/f_walk_neutral_01.glb",
+    "totalKB": 46
+  },
+  {
+    "id": "f_gestic_talk_neutral_01",
+    "kind": "animation",
+    "source": "CodeLove 3D Library (Animations)",
+    "sourceUrl": "https://models.codelove.in/",
+    "downloadUrl": "https://models.codelove.in/animations/f_gestic_talk_neutral_01.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/f_gestic_talk_neutral_01.glb",
+    "totalKB": 444
+  },
+  {
+    "id": "m_idle_look_around_01",
+    "kind": "animation",
+    "source": "CodeLove 3D Library (Animations)",
+    "sourceUrl": "https://models.codelove.in/",
+    "downloadUrl": "https://models.codelove.in/animations/m_idle_look_around_01.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/m_idle_look_around_01.glb",
+    "totalKB": 96
+  },
+  {
+    "id": "m_gestic_thoughtful_01",
+    "kind": "animation",
+    "source": "CodeLove 3D Library (Animations)",
+    "sourceUrl": "https://models.codelove.in/",
+    "downloadUrl": "https://models.codelove.in/animations/m_gestic_thoughtful_01.glb",
+    "creators": "CodeLove 3D Library",
+    "license": "MIT License",
+    "attribution": "CodeLove 3D Library (MIT)",
+    "entry": "/assets/models/humans/m_gestic_thoughtful_01.glb",
+    "totalKB": 169
+  },
+  {
+    "id": "rock_09",
+    "kind": "model",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/rock_09",
+    "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_09/rock_09_1k.gltf",
+    "creators": "Jenelle van Heerden",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/rock_09/rock_09_1k.gltf",
+    "totalKB": 1918
+  },
+  {
+    "id": "fire_hydrant",
+    "kind": "model",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/fire_hydrant",
+    "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fire_hydrant/fire_hydrant_1k.gltf",
+    "creators": "Gonçalo Felício",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "entry": "/assets/models/fire_hydrant/fire_hydrant_1k.gltf",
+    "totalKB": 5392
+  },
+  {
+    "id": "Ground048",
+    "kind": "texture",
+    "source": "ambientCG",
+    "sourceUrl": "https://ambientcg.com/view?id=Ground048",
+    "downloadUrl": "https://ambientcg.com/get?file=Ground048_1K-JPG.zip",
+    "creators": "ambientCG (Lennart Demes)",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "maps": {
+      "map": "/assets/textures/Ground048/Ground048_1K-JPG_Color.jpg",
+      "normalMap": "/assets/textures/Ground048/Ground048_1K-JPG_NormalGL.jpg",
+      "roughnessMap": "/assets/textures/Ground048/Ground048_1K-JPG_Roughness.jpg"
+    },
+    "totalKB": 5013
+  },
+  {
+    "id": "Asphalt031",
+    "kind": "texture",
+    "source": "ambientCG",
+    "sourceUrl": "https://ambientcg.com/view?id=Asphalt031",
+    "downloadUrl": "https://ambientcg.com/get?file=Asphalt031_1K-JPG.zip",
+    "creators": "ambientCG (Lennart Demes)",
+    "license": "CC0 1.0 Universal",
+    "attribution": "None required (CC0 1.0 Public Domain)",
+    "maps": {
+      "map": "/assets/textures/Asphalt031/Asphalt031_1K-JPG_Color.jpg",
+      "normalMap": "/assets/textures/Asphalt031/Asphalt031_1K-JPG_NormalGL.jpg",
+      "roughnessMap": "/assets/textures/Asphalt031/Asphalt031_1K-JPG_Roughness.jpg"
+    },
+    "totalKB": 3618
+  }
+]
